@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><title>LEO LAB - collegamento</title>
+<meta name="robots" content="noindex"></head>
+<body style="font-family:sans-serif;max-width:640px;margin:40px auto">
+<h1>LEO LAB</h1>
+<p id="msg">Pagina di ritorno per l'autorizzazione TikTok dello strumento di statistiche di LEO LAB.</p>
+<script>
+  if (location.search.indexOf("code=") !== -1) {
+    document.getElementById("msg").textContent =
+      "Autorizzazione ricevuta. Copia l'indirizzo completo dalla barra del browser e incollalo nel terminale dello script. Non condividerlo con nessuno.";
+  }
+</script>
+<p><a href="privacy.html">Privacy</a> · <a href="termini.html">Termini</a></p>
+</body></html>
